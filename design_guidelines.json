@@ -1,0 +1,99 @@
+{
+  "theme": "Light",
+  "archetype": "1 (Organic & Earthy) with Medical Blue adaptation",
+  "vibe": "Trustworthy, calming, professional, human, airy, and warm. Avoids sterile corporate feeling by incorporating warm sand accents.",
+  "colors": {
+    "background": {
+      "primary": "#F9FAFB",
+      "secondary": "#F3F4F6",
+      "glass": "bg-white/70"
+    },
+    "text": {
+      "primary": "#0F172A",
+      "secondary": "#475569",
+      "inverse": "#FFFFFF"
+    },
+    "brand": {
+      "primary": "#1E3A8A",
+      "secondary": "#3B82F6",
+      "accent": "#0284C7"
+    },
+    "border": {
+      "subtle": "#E2E8F0"
+    }
+  },
+  "typography": {
+    "primary_font": "Outfit",
+    "secondary_font": "Plus Jakarta Sans",
+    "scales": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-tight",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight",
+      "h3": "text-xl sm:text-2xl",
+      "h4": "text-lg sm:text-xl",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm uppercase tracking-[0.2em]"
+    },
+    "instructions": "Use font-light or font-medium for headers to appear modern and approachable. Never use Inter for headers. Overlines must be small, uppercase, and widely tracked."
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "Generous spacing. Use p-12 to p-24 for main section padding. Containers with borders need inner padding p-6 or p-8.",
+    "grid_system": "Mobile-first. Use Mode A ('Tetris' Grid) for the About section with asymmetrical gaps (gap-8 to gap-12). For Services, use Mode B ('Control Room' Grid) but space it out to feel less dense.",
+    "alignment": "Left-align paragraphs, labels, and forms for readability. Hero can be left-aligned or center-aligned based on image composition."
+  },
+  "components_and_surfaces": {
+    "cards": "Flat background or Crystal Glassmorphism (bg-white/70, backdrop-blur-xl, border-white/40). Shadows should be soft, diffuse ambient shadow (shadow-sm or shadow-lg on hover).",
+    "buttons": "Rounded edges (rounded-full or rounded-xl). Primary button bg-[#1E3A8A] text-white hover:bg-[#0F4C81]. Add slight lift (-translate-y-1) on hover.",
+    "forms": "Use Shadcn Form components. Inputs must have clear border and high contrast on focus (focus:ring-2 focus:ring-[#3B82F6] focus:border-transparent). Background of inputs #FFFFFF.",
+    "navigation": "Sticky header with Crystal Glassmorphism. Ensure high contrast text. Hide links behind a hamburger menu ONLY on mobile.",
+    "icons": "Use lucide-react (default) or @phosphor-icons/react for soft, approachable duotone medical icons."
+  },
+  "animations": {
+    "interactions": "Hover states on all buttons and cards. Focus states for accessibility.",
+    "transitions": "Smooth transitions on transform and opacity (e.g., transition-all duration-300 ease-out).",
+    "scroll": "Fade-in and slight slide-up on scroll for major sections (staggered for lists)."
+  },
+  "media": {
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://images.unsplash.com/photo-1764727291644-5dcb0b1a0375?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwxfHxob3NwaXRhbCUyMGxvYmJ5JTIwYnJpZ2h0fGVufDB8fHx8MTc3NTQ2Nzc3MHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Modern bright clinic reception",
+        "instructions": "Use as a background layer with a white gradient overlay (e.g., bg-white/80 or gradient to white) to keep text readable."
+      },
+      {
+        "category": "about_doctor",
+        "url": "https://images.unsplash.com/photo-1758691463582-11aea602cd4a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwyfHxkb2N0b3IlMjBvZmZpY2UlMjBjbGVhbnxlbnwwfHx8fDE3NzU0Njc3NzB8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Smiling doctor standing with arms crossed",
+        "instructions": "Use in the About section to build trust."
+      },
+      {
+        "category": "service_consultation",
+        "url": "https://images.unsplash.com/photo-1758691462666-6470b740f544?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwyfHxjYXJpbmclMjBkb2N0b3IlMjB3aXRoJTIwcGF0aWVudHxlbnwwfHx8fDE3NzU0Njc3NjJ8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Doctor consulting patient",
+        "instructions": "Use for the 'Consultation' service card/section."
+      },
+      {
+        "category": "service_checkup",
+        "url": "https://images.unsplash.com/photo-1758691462123-8a17ae95d203?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwyfHxtZWRpY2FsJTIwY29uc3VsdGF0aW9uJTIwc3RldGhvc2NvcGV8ZW58MHx8fHwxNzc1NDY3NzYyfDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Doctor checking patient's blood pressure",
+        "instructions": "Use for the 'General Checkup' service card/section."
+      },
+      {
+        "category": "service_treatment",
+        "url": "https://images.unsplash.com/photo-1758691463198-dc663b8a64e4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwxfHxtZWRpY2FsJTIwY29uc3VsdGF0aW9uJTIwc3RldGhvc2NvcGV8ZW58MHx8fHwxNzc1NDY3NzYyfDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Doctor writing notes in treatment session",
+        "instructions": "Use for the 'Basic Treatments' service card/section."
+      }
+    ],
+    "icons": "lucide-react"
+  },
+  "instructions_to_main_agent": [
+    "Strictly follow the color palette. DO NOT invent colors.",
+    "Ensure the hero section overlay isn't just a heavy black blanket; use a white gradient or white glassmorphism since this is a Light theme.",
+    "For Services, avoid standard Bootstrap cards. Use large images with clean, overlapping text boxes or asymmetrical borders.",
+    "The Contact Form must be clean and clearly validated. Use Shadcn UI for the form components.",
+    "Add 'data-testid' to all interactive elements (buttons, inputs, links, form-submit-button) for testing.",
+    "Font choices: Use Outfit for all headings (H1-H4) and Plus Jakarta Sans for body text. Use Google Fonts via next/font or standard link tags.",
+    "Setup an Express/Node.js backend with MongoDB for the Contact Form as per problem statement, and integrate with Axios/Fetch."
+  ]
+}
