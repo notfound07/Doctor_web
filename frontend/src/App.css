@@ -1,34 +1,74 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* Scroll animations */
+.animate-fade-up {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.animate-fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+/* Staggered children */
+.stagger-children > * {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+.stagger-children.visible > *:nth-child(1) { transition-delay: 0ms; opacity: 1; transform: translateY(0); }
+.stagger-children.visible > *:nth-child(2) { transition-delay: 120ms; opacity: 1; transform: translateY(0); }
+.stagger-children.visible > *:nth-child(3) { transition-delay: 240ms; opacity: 1; transform: translateY(0); }
+.stagger-children.visible > *:nth-child(4) { transition-delay: 360ms; opacity: 1; transform: translateY(0); }
+
+/* Glass card hover */
+.glass-card {
+  transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
+}
+.glass-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -12px rgba(30, 58, 138, 0.12);
 }
 
-.App-link {
-    color: #61dafb;
+/* Hero overlay */
+.hero-gradient {
+  background: linear-gradient(135deg, rgba(249,250,251,0.95) 0%, rgba(249,250,251,0.8) 50%, rgba(249,250,251,0.6) 100%);
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+/* Service card image */
+.service-img-wrapper {
+  overflow: hidden;
+}
+.service-img-wrapper img {
+  transition: transform 0.5s ease-out;
+}
+.service-img-wrapper:hover img {
+  transform: scale(1.05);
+}
+
+/* Button lift */
+.btn-lift {
+  transition: transform 0.25s ease-out, box-shadow 0.25s ease-out;
+}
+.btn-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px -8px rgba(30, 58, 138, 0.3);
+}
+
+/* Nav active link */
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #1E3A8A;
+  transition: width 0.3s ease-out;
+}
+.nav-link:hover::after {
+  width: 100%;
 }
